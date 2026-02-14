@@ -1,0 +1,28 @@
+{
+  "campaigns": [
+    {
+      "id": 101,
+      "name": "Summer Sale 2025 - Social Media Blitz",
+      "status": "Active",
+      "budget": 5000
+    },
+    {
+      "id": 102,
+      "name": "Q3 Product Launch - Video Campaign",
+      "status": "Paused",
+      "budget": 7500.5
+    },
+    {
+      "id": 103,
+      "name": "Winter Holiday Campaign",
+      "status": "Active",
+      "budget": 6200
+    },
+    {
+      "id": 104,
+      "name": "Spring 2024 Retargeting Ads",
+      "status": "Archived",
+      "budget": 3000
+    }
+  ]
+}
